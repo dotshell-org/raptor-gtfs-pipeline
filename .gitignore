@@ -74,3 +74,8 @@ build/
 
 # Local data retained from the former console
 /console/data/
+
+# Env vars
+.env
+.env.*
+!.env.example
